@@ -11,8 +11,8 @@
 
   #### Action                                  
   
-1. Research Coding Standards **[Allocated team member(s):AS, SN, MH]** 
-2. Documentation Tool  **[Allocated team member(s) :AR, SH, MH]**
+1. Research Coding Standards **[Allocated team member(s):   AS, SN, MH]** 
+2. Documentation Tool  **[Allocated team member(s) :   AR, SH, MH]**
   
       **Deadline:** 28/08/2020
 
