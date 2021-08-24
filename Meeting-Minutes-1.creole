@@ -1,4 +1,4 @@
- **Date/Location:** 05-Aug-2020, Discord
+ **Date/Location:** 21-Aug-2021, Zoom
 
  **Attendees:** Auddhaya Shabab Salehin (AS), Saleh Ahmed Rony (AR), Sazzad Hossain Nayem (SN), Monjurul Haque Masud (MH), Shahadat Hossain Shawon (SH), Mohammad Hasanat (MH).
 ## Decisions
@@ -7,3 +7,4 @@
 ## Actions
 * Research about at least two coding standards.
 * came up with at least one Documentation Tool (two if possible).
+
