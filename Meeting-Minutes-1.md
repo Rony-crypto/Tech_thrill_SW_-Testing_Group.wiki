@@ -2,10 +2,10 @@
 
  **Attendees:** Auddhaya Shabab Salehin (AS), Saleh Ahmed Rony (SA), Sazzad Hossain Nayem (SN), Monjurul Haque Masud (HM), Shahadat Hossain Shawon (SH), Mohammad Hasanat (MH).
  
-# Decisions
+### Decisions
 * Python Programming Language is selected for the project.
 * Django is selected as a FrameWork.
-# Actions
+### Actions
 * Research about at least two coding standards.
 * came up with at least one Documentation Tool (two if possible).
 
@@ -15,6 +15,8 @@
 2. Documentation Tool  **[Allocated team member(s) :   SA, SH, MH]**
   
       **Deadline:** 28/08/2020
+
+
 
  
 
