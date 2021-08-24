@@ -1,6 +1,6 @@
 ### Date/Location: 21-Aug-2021, Zoom 
 
-### Information Updates/Reminders
+### Information Reminders
 
 
 * The next 3-4 months, we are going to work on a project.
