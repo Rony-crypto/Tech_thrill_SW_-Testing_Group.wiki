@@ -1,7 +1,9 @@
  **Date/Location:** 21-Aug-2021, Zoom
 
  **Attendees:** Auddhaya Shabab Salehin (AS), Saleh Ahmed Rony (AR), Sazzad Hossain Nayem (SN), Monjurul Haque Masud (MH), Shahadat Hossain Shawon (SH), Mohammad Hasanat (MH).
-## Decisions
+ 
+ 
+
 * Python Programming Language is selected for the project.
 * Django is selected as a FrameWork.
 ## Actions
