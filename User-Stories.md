@@ -9,9 +9,12 @@
 * **TECHNICAL EXPERTISE:** Users should be comfortable using general purpose applications on the computer system.
 * **Authentication:** User must be a citizen who has an NID number.
 ### 1.3 User Needs:
-It is an advanced rail operations solution for rail services, schedules, inventory, fares and rules to improve customer service.It includes a train schedule tool for creating timetables to define arrival and departure times, station routes, and service days.
+It is an advanced rail operations solution for rail services, schedules, inventory, fares and rules to improve customer service. It includes a train schedule tool for creating timetables to define arrival and departure times, station routes, and service days.
+
 For users, a distance-based and market-based pricing is available. This system also has dynamic pricing rules that include conditions such as a discount for a return journey or disruption.
+
 Various passenger types can be managed, with their relevant concession, and promotions and discount coupons being applied during the booking process.
+
 Seats can be optimised using an algorithm where the system designates places based on gender, number and passenger type, such as children travelling with adults.
 
 ### 1.4 Assumptions:
