@@ -1,18 +1,25 @@
 ## 1. USER INFORMATION
 ### 1.1 User Classes and Characteristics:
 * **Management people:** This person uses this system to update train information and to generate reports.
-* **Customers:** This person use this system to book ticket and pay the price.
+* **Customers:** This person uses this system to book tickets and pay the price.
 * **Passengers:** This person uses this system to know the train information, ticket information, time schedule and seat information.
 
 ### 1.2 User Classes: 
 * **EDUCATIONAL LEVEL:** At least users of the system should be comfortable with the English language.
 * **TECHNICAL EXPERTISE:** Users should be comfortable using general purpose applications on the computer system.
-
+* **Authentication:** User must be a citizen who has an NID number.
 ### 1.3 User Needs:
 It is an advanced rail operations solution for rail services, schedules, inventory, fares and rules to improve customer service.It includes a train schedule tool for creating timetables to define arrival and departure times, station routes, and service days.
 For users, a distance-based and market-based pricing is available. This system also has dynamic pricing rules that include conditions such as a discount for a return journey or disruption.
 Various passenger types can be managed, with their relevant concession, and promotions and discount coupons being applied during the booking process.
 Seats can be optimised using an algorithm where the system designates places based on gender, number and passenger type, such as children travelling with adults.
+
+### 1.4 Assumptions:
+* Users can read and write English.
+* Users have devices that support internet service.
+* Users have an internet connection .
+* Users are familiar with web browsing and can interact with website
+
 
 ## 2. FUNCTIONAL REQUIREMENTS
 
