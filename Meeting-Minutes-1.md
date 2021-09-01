@@ -10,11 +10,14 @@
 * came up with at least one Documentation Tool (two if possible).
 
   #### Action                                  
+ 
+| Action | Allocated Team members | deadline | 
+| ----   | ---------------------- | -------- |    
+| Research Coding Standards |AS, SN, HM | 29/08/2021 |
+| Documentation Tools | SA, SH, MH | 29/08/2021 |
+               
   
-1. Research Coding Standards **[Allocated team member(s):   AS, SN, HM]** 
-2. Documentation Tool  **[Allocated team member(s) :   SA, SH, MH]**
-  
-      **Deadline:** 28/08/2021
+
 
 
 
