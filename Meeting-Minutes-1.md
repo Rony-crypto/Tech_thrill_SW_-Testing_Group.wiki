@@ -1,4 +1,4 @@
- **Date/Location:** 25-Aug-2021, Zoom
+ **Date/Location:** 21-Aug-2021, Zoom
 
  **Attendees:** Auddhaya Shabab Salehin (AS), Saleh Ahmed Rony (SA), Sazzad Hossain Nayem (SN), Monjurul Haque Masud (HM), Shahadat Hossain Shawon (SH), Mohammad Hasanat (MH).
  
