@@ -14,7 +14,7 @@
 1. Research Coding Standards **[Allocated team member(s):   AS, SN, HM]** 
 2. Documentation Tool  **[Allocated team member(s) :   SA, SH, MH]**
   
-      **Deadline:** 1/09/2021
+      **Deadline:** 28/08/2021
 
 
 
