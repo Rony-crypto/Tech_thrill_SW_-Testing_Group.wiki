@@ -39,7 +39,7 @@ Seats can be optimised using an algorithm where the system designates places bas
 * Has to write his username and password correctly.
 * Then the user has to click the login button to enter the account.
 
-### 2.3 As a user,  I want to see train status and schedules. 
+### 2.3 As a user,  I want to check train status and schedules. 
 #### Confirmation:
 * The user has to use the search filter correctly to find his required information.
 * Putting in the route from where and to where.
