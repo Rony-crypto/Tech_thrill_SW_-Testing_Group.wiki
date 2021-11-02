@@ -13,14 +13,8 @@
  
 | Action | Allocated Team members | deadline | 
 | ----   | ---------------------- | -------- |    
-| Research Coding Standards |AS, SN | 29/09/2021 |
-| Documentation Tools | MH | 29/09/2021 |
-| Research Coding Standards |AS | 29/09/2021 |
-| Documentation Tools | MH | 29/09/2021 |
-| Research Coding Standards |AS, HM | 29/09/2021 |
-| Documentation Tools | SH, MH | 29/09/2021 |
-| Research Coding Standards |AS, SN | 29/09/2021 |
-| Documentation Tools | SA, SH, MH | 29/09/2021 |
-| Research Coding Standards | SN, HM | 29/09/2021 |
-| Documentation Tools | SH | 29/09/2021 |
-
+| User Classes and Characteristics | AS, SN | 29/09/2021 |
+| User Needs | MH | 29/09/2021 |
+| Research Coding Standards | SA | 29/09/2021 |
+| Documentation Tools | AS | 29/09/2021 |
+| Functional Requirements | HM, SH | 29/09/2021 |
