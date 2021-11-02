@@ -27,8 +27,8 @@ Among its features are the following:
 * Various extensions are available, e.g. for automatic testing of snippets and inclusion of appropriately formatted docstrings
 * Setuptools integration
 
-Source Code Documentation Example:
-Source Code:
+**Source Code Documentation Example:**
+
 def foo(arg1, arg2):
     """
     A method's docstring with parameters and return value.
