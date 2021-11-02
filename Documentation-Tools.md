@@ -27,7 +27,7 @@ Among its features are the following:
 * Various extensions are available, e.g. for automatic testing of snippets and inclusion of appropriately formatted docstrings
 * Setuptools integration
 
-# Source Code Documentation Example:
+Source Code Documentation Example:
 Source Code:
 def foo(arg1, arg2):
     """
@@ -51,5 +51,7 @@ def foo(arg1, arg2):
         
         return '' + 1
 
-HTML Documentation:
+
+**HTML Documentation:**
+
 ![](https://davidstutz.de/wordpress/wp-content/uploads/2016/12/sphinx.jpg)
