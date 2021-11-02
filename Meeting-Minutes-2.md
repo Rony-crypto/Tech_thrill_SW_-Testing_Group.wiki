@@ -7,7 +7,6 @@
 * Documentation tool “Sphinx” is selected for the project.
 ### Actions
 * Complete Use case diagram.
-* Complete Use case details.
 * Complete UI draft for each function.
 
   #### Action                                  
